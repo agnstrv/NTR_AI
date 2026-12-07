@@ -1,13 +1,13 @@
 {
-    "generated":  "2026-12-07 01:22",
-    "generated_utc":  "2026-12-07T01:22:50Z",
+    "generated":  "2026-12-07 10:06",
+    "generated_utc":  "2026-12-07T10:06:46Z",
     "label":  "",
     "live":  {
                  "sessions_7d":  0,
                  "sessions_total":  0,
                  "examples":  1,
-                 "uploads_7d":  0,
-                 "active_people_7d":  0,
+                 "uploads_7d":  2,
+                 "active_people_7d":  1,
                  "measurements":  0,
                  "minutes_saved_7d":  0
              },
@@ -16,8 +16,34 @@
                    "gh":  true,
                    "repo":  "https://github.com/agnstrv/NTR_AI",
                    "main":  "origin/main",
-                   "refs_scanned":  24,
+                   "refs_scanned":  25,
                    "branches":  [
+                                    {
+                                        "branch":  "work/roman-kasyan/npm-oks/modeling-v2",
+                                        "user":  "roman",
+                                        "user_raw":  "roman-kasyan",
+                                        "topic":  "npm-oks/modeling-v2",
+                                        "last_commit":  "2026-12-07T11:13:42+03:00",
+                                        "last_date":  "2026-12-07",
+                                        "subject":  "Указать modeling-v2 как ветку публикации UV",
+                                        "commits_7d":  2,
+                                        "commits_14d":  3,
+                                        "ahead":  3,
+                                        "pr":  null
+                                    },
+                                    {
+                                        "branch":  "work/roman-kasyan/npm-oks/uv-finish-groups",
+                                        "user":  "roman",
+                                        "user_raw":  "roman-kasyan",
+                                        "topic":  "npm-oks/uv-finish-groups",
+                                        "last_commit":  "2026-12-07T11:10:24+03:00",
+                                        "last_date":  "2026-12-07",
+                                        "subject":  "Уточнить группировку UV по отделке в среднем сценарии НПМ",
+                                        "commits_7d":  1,
+                                        "commits_14d":  2,
+                                        "ahead":  2,
+                                        "pr":  null
+                                    },
                                     {
                                         "branch":  "proposal/v2-harness",
                                         "user":  "artem-safro",
@@ -125,19 +151,6 @@
                                         "commits_7d":  0,
                                         "commits_14d":  2,
                                         "ahead":  2,
-                                        "pr":  null
-                                    },
-                                    {
-                                        "branch":  "work/roman-kasyan/npm-oks/modeling-v2",
-                                        "user":  "roman",
-                                        "user_raw":  "roman-kasyan",
-                                        "topic":  "npm-oks/modeling-v2",
-                                        "last_commit":  "2026-11-24T10:57:29+03:00",
-                                        "last_date":  "2026-11-24",
-                                        "subject":  "Описать НПМ моделирование. Версия 2.0",
-                                        "commits_7d":  0,
-                                        "commits_14d":  1,
-                                        "ahead":  1,
                                         "pr":  null
                                     },
                                     {
@@ -379,13 +392,13 @@
                                          "user":  "roman",
                                          "known":  true,
                                          "sessions":  0,
-                                         "uploads":  0,
+                                         "uploads":  2,
                                          "prs":  0,
                                          "prs_open":  1,
                                          "minutes_saved":  0,
-                                         "branches":  4,
-                                         "last_activity":  "2026-11-24",
-                                         "last_upload":  "2026-11-24"
+                                         "branches":  5,
+                                         "last_activity":  "2026-12-07",
+                                         "last_upload":  "2026-12-07"
                                      },
                                      {
                                          "user":  "ivan",
@@ -500,38 +513,6 @@
                           "action":  "выгрузи текущую работу в свою ветку"
                       },
                       {
-                          "user":  "roman",
-                          "level":  "amber",
-                          "last_upload":  "2026-11-24",
-                          "days_since_upload":  13,
-                          "uploads_7d":  0,
-                          "sessions_7d":  0,
-                          "sessions_total":  0,
-                          "cards_unmeasured":  6,
-                          "cards_unmeasured_titles":  [
-                                                          "НПМ-здание через нейронку (сценарий Ромы)",
-                                                          "Расстановка растений по альбому"
-                                                      ],
-                          "prs_waiting":  [
-
-                                          ],
-                          "cross_test":  {
-                                             "id":  "window-atlas",
-                                             "title":  "Атлас окон НПМ",
-                                             "author":  "artem-nagornov",
-                                             "cell":  "oks-npm",
-                                             "same_cell":  true,
-                                             "text":  "проверь у коллеги: Атлас окон НПМ (Артём Нагорнов)",
-                                             "prompt":  "ntr. Хочу проверить на своём проекте наработку коллеги: Атлас окон НПМ (Артём Нагорнов), этап oks-npm/textures. Режим apply."
-                                         },
-                          "facts":  [
-                                        "последняя выгрузка: 13 дн назад (24.11); за 7 дней выгрузок: 0",
-                                        "сессии ещё не записываются — начни задачу с `ntr`",
-                                        "инструментов без замера времени: 6 — НПМ-здание через нейронку (сценарий Ромы); Расстановка растений по альбому и ещё 4"
-                                    ],
-                          "action":  "проверь у коллеги: Атлас окон НПМ (Артём Нагорнов)"
-                      },
-                      {
                           "user":  "artem-nagornov",
                           "level":  "amber",
                           "last_upload":  "2026-11-25",
@@ -606,6 +587,38 @@
                                         "PR ждут ревью больше 7 дней: #30 (45 дн, черновик), #31 (24 дн)"
                                     ],
                           "action":  "посмотри PR #30, #31"
+                      },
+                      {
+                          "user":  "roman",
+                          "level":  "green",
+                          "last_upload":  "2026-12-07",
+                          "days_since_upload":  0,
+                          "uploads_7d":  2,
+                          "sessions_7d":  0,
+                          "sessions_total":  0,
+                          "cards_unmeasured":  6,
+                          "cards_unmeasured_titles":  [
+                                                          "НПМ-здание через нейронку (сценарий Ромы)",
+                                                          "Расстановка растений по альбому"
+                                                      ],
+                          "prs_waiting":  [
+
+                                          ],
+                          "cross_test":  {
+                                             "id":  "window-atlas",
+                                             "title":  "Атлас окон НПМ",
+                                             "author":  "artem-nagornov",
+                                             "cell":  "oks-npm",
+                                             "same_cell":  true,
+                                             "text":  "проверь у коллеги: Атлас окон НПМ (Артём Нагорнов)",
+                                             "prompt":  "ntr. Хочу проверить на своём проекте наработку коллеги: Атлас окон НПМ (Артём Нагорнов), этап oks-npm/textures. Режим apply."
+                                         },
+                          "facts":  [
+                                        "последняя выгрузка: сегодня (07.12); за 7 дней выгрузок: 2",
+                                        "сессии ещё не записываются — начни задачу с `ntr`",
+                                        "инструментов без замера времени: 6 — НПМ-здание через нейронку (сценарий Ромы); Расстановка растений по альбому и ещё 4"
+                                    ],
+                          "action":  "проверь у коллеги: Атлас окон НПМ (Артём Нагорнов)"
                       }
                   ],
     "active":  [
