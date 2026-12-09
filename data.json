@@ -1,6 +1,6 @@
 {
-    "generated":  "2026-12-08 21:29",
-    "generated_utc":  "2026-12-08T21:29:12Z",
+    "generated":  "2026-12-09 06:00",
+    "generated_utc":  "2026-12-09T06:00:28Z",
     "label":  "",
     "live":  {
                  "sessions_7d":  0,
@@ -71,7 +71,7 @@
                                         "last_date":  "2026-11-25",
                                         "subject":  "Index five reusable NPM modeling script packages",
                                         "commits_7d":  0,
-                                        "commits_14d":  4,
+                                        "commits_14d":  0,
                                         "ahead":  4,
                                         "pr":  null
                                     },
@@ -84,7 +84,7 @@
                                         "last_date":  "2026-11-25",
                                         "subject":  "Add measured repeat-tile atlas generator",
                                         "commits_7d":  0,
-                                        "commits_14d":  1,
+                                        "commits_14d":  0,
                                         "ahead":  3,
                                         "pr":  null
                                     },
@@ -97,7 +97,7 @@
                                         "last_date":  "2026-11-25",
                                         "subject":  "Add binary material maps from an existing atlas",
                                         "commits_7d":  0,
-                                        "commits_14d":  1,
+                                        "commits_14d":  0,
                                         "ahead":  1,
                                         "pr":  null
                                     },
@@ -110,7 +110,7 @@
                                         "last_date":  "2026-11-25",
                                         "subject":  "Add balcony and stepped belt mesh builders",
                                         "commits_7d":  0,
-                                        "commits_14d":  1,
+                                        "commits_14d":  0,
                                         "ahead":  1,
                                         "pr":  null
                                     },
@@ -123,7 +123,7 @@
                                         "last_date":  "2026-11-25",
                                         "subject":  "Add conservative mesh T-junction repair tools",
                                         "commits_7d":  0,
-                                        "commits_14d":  1,
+                                        "commits_14d":  0,
                                         "ahead":  1,
                                         "pr":  null
                                     },
@@ -136,7 +136,7 @@
                                         "last_date":  "2026-11-25",
                                         "subject":  "Add reusable NPM foundation extrusion CLI",
                                         "commits_7d":  0,
-                                        "commits_14d":  1,
+                                        "commits_14d":  0,
                                         "ahead":  2,
                                         "pr":  null
                                     },
@@ -149,7 +149,7 @@
                                         "last_date":  "2026-11-25",
                                         "subject":  "Point DOMO handoff to the shared NPM branch",
                                         "commits_7d":  0,
-                                        "commits_14d":  2,
+                                        "commits_14d":  0,
                                         "ahead":  2,
                                         "pr":  null
                                     },
@@ -345,7 +345,7 @@
                                         "state":  "OPEN",
                                         "draft":  false,
                                         "created":  "2026-11-13",
-                                        "age_days":  25,
+                                        "age_days":  26,
                                         "updated":  "2026-11-13",
                                         "author":  "agnstrv",
                                         "user":  "roman"
@@ -357,7 +357,7 @@
                                         "state":  "OPEN",
                                         "draft":  true,
                                         "created":  "2026-10-23",
-                                        "age_days":  46,
+                                        "age_days":  47,
                                         "updated":  "2026-10-23",
                                         "author":  "agnstrv",
                                         "user":  "artem-nagornov"
@@ -440,7 +440,7 @@
                  {
                      "key":  "prs",
                      "label":  "PR ждут мейнтейнера",
-                     "value":  "2 (старший — 46 дн)"
+                     "value":  "2 (старший — 47 дн)"
                  },
                  {
                      "key":  "sessions",
@@ -485,7 +485,7 @@
                           "user":  "ivan",
                           "level":  "red",
                           "last_upload":  "2026-10-19",
-                          "days_since_upload":  50,
+                          "days_since_upload":  51,
                           "uploads_7d":  0,
                           "sessions_7d":  0,
                           "sessions_total":  0,
@@ -506,7 +506,7 @@
                                              "prompt":  "ntr. Хочу проверить на своём проекте наработку коллеги: Перемоделирование МАФ (сценарий Ромы) (Роман Касьян), этап ground-npm/maf. Режим apply."
                                          },
                           "facts":  [
-                                        "последняя выгрузка: 50 дн назад (19.10); за 7 дней выгрузок: 0",
+                                        "последняя выгрузка: 51 дн назад (19.10); за 7 дней выгрузок: 0",
                                         "сессии ещё не записываются — начни задачу с `ntr`",
                                         "инструментов без замера времени: 1 — Сценарий МАФ (UV, свет)"
                                     ],
@@ -514,9 +514,9 @@
                       },
                       {
                           "user":  "artem-nagornov",
-                          "level":  "amber",
+                          "level":  "red",
                           "last_upload":  "2026-11-25",
-                          "days_since_upload":  13,
+                          "days_since_upload":  14,
                           "uploads_7d":  0,
                           "sessions_7d":  0,
                           "sessions_total":  0,
@@ -538,17 +538,17 @@
                                              "prompt":  "ntr. Хочу проверить на своём проекте наработку коллеги: Сценарий НПМ ОКС light/medium (окна, маска, bake) (Роман Касьян), этап oks-npm/textures. Режим apply."
                                          },
                           "facts":  [
-                                        "последняя выгрузка: 13 дн назад (25.11); за 7 дней выгрузок: 0",
+                                        "последняя выгрузка: 14 дн назад (25.11); за 7 дней выгрузок: 0",
                                         "сессии ещё не записываются — начни задачу с `ntr`",
                                         "инструментов без замера времени: 7 — Рамы и стекло ВПМ; Атлас окон НПМ и ещё 5"
                                     ],
-                          "action":  "проверь у коллеги: Сценарий НПМ ОКС light/medium (окна, маска, bake) (Роман Касьян)"
+                          "action":  "выгрузи текущую работу в свою ветку"
                       },
                       {
                           "user":  "artem-safro",
                           "level":  "amber",
                           "last_upload":  "2026-11-27",
-                          "days_since_upload":  11,
+                          "days_since_upload":  12,
                           "uploads_7d":  0,
                           "sessions_7d":  0,
                           "sessions_total":  0,
@@ -560,13 +560,13 @@
                           "prs_waiting":  [
                                               {
                                                   "number":  30,
-                                                  "age_days":  46,
+                                                  "age_days":  47,
                                                   "draft":  true,
                                                   "title":  "Добавить проектную команду /push для публикации наработок чата"
                                               },
                                               {
                                                   "number":  31,
-                                                  "age_days":  25,
+                                                  "age_days":  26,
                                                   "draft":  false,
                                                   "title":  "Правила перемоделирования МАФов Ромы и запуск сценария Codex"
                                               }
@@ -581,10 +581,10 @@
                                              "prompt":  "ntr. Хочу проверить на своём проекте наработку коллеги: Сценарий МАФ (UV, свет) (Иван Проселков), этап ground-npm/maf. Режим apply."
                                          },
                           "facts":  [
-                                        "последняя выгрузка: 11 дн назад (27.11); за 7 дней выгрузок: 0",
+                                        "последняя выгрузка: 12 дн назад (27.11); за 7 дней выгрузок: 0",
                                         "сессии ещё не записываются — начни задачу с `ntr`",
                                         "инструментов без замера времени: 3 — Replacer: замена родитель/дети (Max); Генерация граунда и проекция на рельеф (Max) и ещё 1",
-                                        "PR ждут ревью больше 7 дней: #30 (46 дн, черновик), #31 (25 дн)"
+                                        "PR ждут ревью больше 7 дней: #30 (47 дн, черновик), #31 (26 дн)"
                                     ],
                           "action":  "посмотри PR #30, #31"
                       },
@@ -592,7 +592,7 @@
                           "user":  "roman",
                           "level":  "green",
                           "last_upload":  "2026-12-07",
-                          "days_since_upload":  1,
+                          "days_since_upload":  2,
                           "uploads_7d":  3,
                           "sessions_7d":  0,
                           "sessions_total":  0,
@@ -614,7 +614,7 @@
                                              "prompt":  "ntr. Хочу проверить на своём проекте наработку коллеги: Атлас окон НПМ (Артём Нагорнов), этап oks-npm/textures. Режим apply."
                                          },
                           "facts":  [
-                                        "последняя выгрузка: 1 дн назад (07.12); за 7 дней выгрузок: 3",
+                                        "последняя выгрузка: 2 дн назад (07.12); за 7 дней выгрузок: 3",
                                         "сессии ещё не записываются — начни задачу с `ntr`",
                                         "инструментов без замера времени: 6 — НПМ-здание через нейронку (сценарий Ромы); Расстановка растений по альбому и ещё 4"
                                     ],
